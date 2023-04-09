@@ -1,5 +1,3 @@
-Welcome to the network-communication wiki!
-
 <p>经典的三种IO模型</p>
 
 BIO（阻塞IO / blocking IO / OIO） | JDK1.4之前
